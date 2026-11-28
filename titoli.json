@@ -1,4 +1,48 @@
 {
-  "data": "2026-11-28",
-  "titoli": []
+ "data": "2026-11-28",
+ "data_estesa": "Sabato 28 novembre 2026",
+ "titoli": [
+  {
+   "sezione": "Il quadro globale",
+   "colore": "#4a3f6b",
+   "kicker": "Wall Street",
+   "titolo": "Black Friday, seduta corta e torna la voglia di intelligenza artificiale",
+   "url": "https://www.firstonline.info/borse-27-novembre-piazza-affari-ancora-regina-deuropa-e-il-nasdaq-riparte-con-lai-anthropic-risorge-nvidia-no/"
+  },
+  {
+   "sezione": "Il quadro globale",
+   "colore": "#4a3f6b",
+   "kicker": "Medio Oriente",
+   "titolo": "Erdogan completa la ratifica del patto di difesa della Mecca",
+   "url": "https://www.timesofisrael.com/liveblog-november-27-2026/"
+  },
+  {
+   "sezione": "Genova e Liguria",
+   "colore": "#b5523b",
+   "kicker": "AMT",
+   "titolo": "Venerdì 4 dicembre sciopero degli autobus a Genova",
+   "url": "https://www.primocanale.it/"
+  },
+  {
+   "sezione": "Genova e Liguria",
+   "colore": "#b5523b",
+   "kicker": "Viabilità",
+   "titolo": "Da lunedì cantieri su Sopraelevata e piazza Matteotti",
+   "url": "https://www.liguria24.it/2026/11/27/viabilita-genova-le-modifiche-a-traffico-e-sosta-per-cantieri-dal-27-novembre-al-3-dicembre/883438"
+  },
+  {
+   "sezione": "Genova e Liguria",
+   "colore": "#b5523b",
+   "kicker": "Regione",
+   "titolo": "Bando da 9 milioni per l'edilizia pubblica e sociale",
+   "url": "https://telenord.it/"
+  },
+  {
+   "sezione": "Economia e Finanza",
+   "colore": "#2f6b4f",
+   "kicker": "Piazza Affari",
+   "titolo": "Milano maglia rosa d'Europa con banche e difesa",
+   "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-27-novembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202611270737073527"
+  }
+ ]
 }
