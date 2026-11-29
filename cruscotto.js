@@ -3,7 +3,7 @@
 // Widget GRANDE: 12 riquadri. Widget MEDIO: i primi 6. Schermata di blocco (rettangolare): 3 valori.
 // Colori della freccia: verde = va bene per una famiglia italiana, rosso = va male, grigio = fermo.
 
-const URL_DATI = "https://raw.githubusercontent.com/rcampora85-cpu/lanterna-widget/main/indici.json";
+const URL_DATI = "https://raw.githubusercontent.com/rcampora85-cpu/lanterna-widget/titoli/indici.json";
 
 const COLORI_GRUPPO = {
   prezzi: "#c0563f",

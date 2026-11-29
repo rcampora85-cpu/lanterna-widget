@@ -1,6 +1,6 @@
 # Come aggiornare `indici.json` (cruscotto del widget)
 
-Il file lo aggiorna ogni mattina la routine della Lanterna, dopo la ricerca delle notizie.
+Il file sta sul ramo `titoli` (non su main) e lo aggiorna ogni mattina la routine della Lanterna, dopo la ricerca delle notizie.
 
 ## Regole
 - **Mai inventare o stimare.** Ogni valore viene da una fonte trovata con la ricerca di oggi.
