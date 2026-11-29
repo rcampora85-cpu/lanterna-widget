@@ -4,7 +4,7 @@
 // Installazione: Scriptable → "+" → incolla questo codice → nome "La Lanterna".
 // Poi aggiungi un widget Scriptable MEDIO e scegli lo script "La Lanterna".
 
-const URL_TITOLI = "https://raw.githubusercontent.com/rcampora85-cpu/lanterna-widget/main/titoli.json";
+const URL_TITOLI = "https://raw.githubusercontent.com/rcampora85-cpu/lanterna-widget/titoli/titoli.json";
 const ORE_ROTAZIONE = 5;
 const QUANTI = 3;
 
