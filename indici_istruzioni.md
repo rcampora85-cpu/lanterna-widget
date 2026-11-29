@@ -5,7 +5,7 @@ Il file sta sul ramo `titoli` (non su main) e lo aggiorna ogni mattina la routin
 ## Regole
 - **Mai inventare o stimare.** Ogni valore viene da una fonte trovata con la ricerca di oggi.
 - Se un valore non si trova, **lascia quello precedente** con il suo `periodo` invariato: così il widget mostra la data vera del dato.
-- Mantieni **ordine e `id`** delle 12 voci: i primi 6 sono quelli del widget medio.
+- Mantieni **ordine e `id`** delle 12 voci: le prime 6 (inflazione Italia, Brent, euro/dollaro, BCE, FTSE MIB, spread) sono il primo gruppo del widget medio, le altre 6 il secondo.
 - `dir`: "su", "giu" o "pari" rispetto alla rilevazione precedente. `var`: variazione breve (es. "+1,89%", "−0,02 pp", "da 3,99%", "invariato").
 - `meglio`: non cambiarlo (dice al widget se il rialzo è buono o cattivo per una famiglia).
 - `periodo`: a cosa si riferisce il dato, breve (es. "27 nov", "ottobre", "settembre").
