@@ -1,8 +1,9 @@
 // Cruscotto Italia & Mondo – widget Scriptable
 // Riquadri con inflazione, tassi, energia, mercati e noli, aggiornati ogni mattina.
-// Widget GRANDE: 12 riquadri. Widget MEDIO: i primi 6. Schermata di blocco (rettangolare): 3 valori.
+// Widget GRANDE: 12 riquadri. Widget MEDIO: 6 riquadri che si alternano ogni 2 ore. Schermata di blocco (rettangolare): 3 valori.
 // Colori della freccia: verde = va bene per una famiglia italiana, rosso = va male, grigio = fermo.
 
+const ORE_TURNO = 2; // ogni quante ore il widget medio cambia gruppo di riquadri
 const URL_DATI = "https://raw.githubusercontent.com/rcampora85-cpu/lanterna-widget/titoli/indici.json";
 
 const COLORI_GRUPPO = {
@@ -124,7 +125,12 @@ async function main() {
   const colonne = 3;
   const righe = medio ? 2 : 4;
   const L = 100, H = medio ? 58 : 70, GAP = 6;
-  const lista = d.indici.slice(0, colonne * righe);
+  // Widget medio: turnazione fra gruppi di 6 riquadri ogni ORE_TURNO ore
+  const perPagina = colonne * righe;
+  const pagine = Math.max(1, Math.ceil(d.indici.length / perPagina));
+  const adesso = new Date();
+  const pagina = medio ? Math.floor((adesso.getHours() + adesso.getDate() * 24) / ORE_TURNO) % pagine : 0;
+  const lista = d.indici.slice(pagina * perPagina, pagina * perPagina + perPagina);
 
   if (!medio) {
     const testa = w.addStack();
@@ -157,7 +163,11 @@ async function main() {
     if (r < righe - 1) w.addSpacer(GAP);
   }
 
-  w.refreshAfterDate = new Date(Date.now() + 2 * 60 * 60 * 1000);
+  // aggiornamento all'inizio del prossimo turno (al massimo fra ORE_TURNO ore)
+  const prossimo = new Date(adesso);
+  prossimo.setMinutes(0, 5, 0);
+  prossimo.setHours(adesso.getHours() - (adesso.getHours() % ORE_TURNO) + ORE_TURNO);
+  w.refreshAfterDate = prossimo;
   return w;
 }
 
